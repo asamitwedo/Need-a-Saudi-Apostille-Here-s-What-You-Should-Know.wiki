@@ -30,7 +30,7 @@ For educational certificates, add a couple of days extra since HRD attestation i
 
 ### What Is Saudi Barcode Online Apostille?
 
-Great question. This is the digital twist to the traditional Apostille. **Saudi Barcode Online Apostille**[Online Apostille for Saudi](https://www.wedoattestation.com/saudi-embassy-apostille)is a newer, tech-enabled system where your document’s authenticity is confirmed via a unique barcode. Saudi authorities can scan it to verify that your document has been properly attested.
+Great question. This is the digital twist to the traditional Apostille. **Saudi Barcode Online Apostille** [Online Apostille for Saudi](https://www.wedoattestation.com/saudi-embassy-apostille) is a newer, tech-enabled system where your document’s authenticity is confirmed via a unique barcode. Saudi authorities can scan it to verify that your document has been properly attested.
 
 It’s becoming increasingly common for commercial documents or contracts. At wedoattestation, we handle both physical and barcode-based apostille services depending on your needs.
 
